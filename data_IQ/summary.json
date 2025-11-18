@@ -1,0 +1,18 @@
+{
+  "frequency_points_ghz": [
+    1.303,
+    1.374,
+    1.446,
+    1.515,
+    1.582,
+    1.651,
+    1.72,
+    1.797
+  ],
+  "bandwidth_mhz": 20.0,
+  "sample_rate_mhz": 40.0,
+  "duration_seconds": 1.0,
+  "num_samples": 40000000,
+  "num_channels": 8,
+  "generated_at": "2025-10-23T16:16:21.311822"
+}

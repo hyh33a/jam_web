@@ -1,0 +1,9 @@
+MLU 0-3                    : 0 % 0 % 0 % 0 %         #表示MLU4个核的利用率
+Device CPU Core 0-3        : 1 % 0 % 3 % 0 %  #表示CPU4个核的利用率
+Fan Speed                      : 1 %  #风扇转速
+Temperature                    :  
+        Board                      : 30 C                       #表示板子的温度
+        Cluster 0                  : 32 C                     #表示簇的问题，这个不用管
+Power                          :  
+        Usage                      : 3.25 W               #当前的功耗
+        Cap                        : 15 W                    #最大功耗
